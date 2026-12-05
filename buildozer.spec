@@ -112,7 +112,7 @@ fullscreen = 0
 android.api = 34
 
 # added manually 
-android.build_tools_version = 34.0.0
+# android.build_tools_version = 34.0.0
 
 # (int) Minimum API your APK / AAB will support.
 android.minapi = 21
